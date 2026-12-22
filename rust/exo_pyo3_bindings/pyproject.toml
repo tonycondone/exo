@@ -16,7 +16,7 @@ dependencies = []
 [dependency-groups]
 dev = [
     "exo_pyo3_bindings",
-    "pytest>=8.4.0",
+    "pytest>=9.0.3",
     "pytest-asyncio>=1.0.0",
 ]
 
